@@ -1,0 +1,107 @@
+{
+  "short_name": "AIO Work",
+  "name": "AIO Work - All-in-One Utility App",
+  "description": "All-in-One utility app with camera timestamp, QR code reader/generator, and photo grid features. Created by RaiSTech.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "theme_color": "#667eea",
+  "background_color": "#667eea",
+  "orientation": "portrait",
+  "categories": ["utilities", "productivity", "photography"],
+  "lang": "en",
+  "dir": "ltr",
+  "id": "aio-work-pwa",
+  "prefer_related_applications": false,
+  "shortcuts": [
+    {
+      "name": "Camera Timestamp",
+      "short_name": "Camera",
+      "description": "Take photos with customizable timestamps",
+      "url": "/camera",
+      "icons": [
+        {
+          "src": "logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "QR Scanner",
+      "short_name": "QR",
+      "description": "Scan QR codes and barcodes",
+      "url": "/qr-reader",
+      "icons": [
+        {
+          "src": "logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "QR Generator",
+      "short_name": "Generate",
+      "description": "Create custom QR codes",
+      "url": "/qr-generator",
+      "icons": [
+        {
+          "src": "logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Photo Grid",
+      "short_name": "Grid",
+      "description": "Create photo collages",
+      "url": "/photo-grid",
+      "icons": [
+        {
+          "src": "logo192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "developer": {
+    "name": "RaiSTech",
+    "url": "https://raistech.com"
+  },
+  "screenshots": [
+    {
+      "src": "screenshot1.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "AIO Work main interface showing all four utility features"
+    },
+    {
+      "src": "screenshot1.png",
+      "sizes": "640x360",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "AIO Work mobile interface"
+    }
+  ]
+}
